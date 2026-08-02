@@ -1,92 +1,171 @@
 matches = [
     {
-        "md5": "019E72422B4EBA0F352981C70C23F123",
+        "md5": "1130EDDAA13F63F9CCA8DAF58DFE8009",
         "matches": [
             {
                 "signature": {
-                    "accession": "G3DSA:3.30.460.10",
+                    "accession": "G3DSA:3.40.50.720",
                     "name": None,
-                    "description": "Beta Polymerase, domain 2",
+                    "description": "NAD(P)-binding Rossmann-like Domain",
                     "type": "Homologous_superfamily",
                     "signatureLibraryRelease": {
                         "library": "CATH-Gene3D",
                         "version": "4.3.0",
                     },
-                    "entry": {
-                        "accession": "IPR043519",
-                        "name": "NT_sf",
-                        "description": "Nucleotidyltransferase superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
+                    "entry": None,
                 },
-                "model-ac": "2rffA00",
-                "score": 40.7,
-                "evalue": 7.4e-10,
+                "model-ac": "1obfO01",
+                "score": 484.0,
+                "evalue": 7.6e-145,
                 "locations": [
                     {
-                        "start": 6,
-                        "end": 107,
-                        "hmmStart": 17,
-                        "hmmEnd": 88,
-                        "hmmLength": 111,
-                        "evalue": 2e-09,
-                        "score": 39.4,
+                        "start": 3,
+                        "end": 331,
+                        "hmmStart": 1,
+                        "hmmEnd": 324,
+                        "hmmLength": 325,
+                        "evalue": 8.5e-145,
+                        "score": 483.8,
                         "location-fragments": [
-                            {"start": 6, "end": 107, "dc-status": "CONTINUOUS"}
+                            {"start": 3, "end": 156, "dc-status": "C_TERMINAL_DISC"},
+                            {"start": 323, "end": 331, "dc-status": "N_TERMINAL_DISC"},
                         ],
-                        "hmmBounds": "COMPLETE",
-                        "envelopeStart": 6,
-                        "envelopeEnd": 107,
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 3,
+                        "envelopeEnd": 332,
                     }
                 ],
                 "source": "CATH-Gene3D",
             },
             {
                 "signature": {
-                    "accession": "cd05403",
-                    "name": "NT_KNTase_like",
-                    "description": "Nucleotidyltransferase (NT) domain of Staphylococcus aureus kanamycin nucleotidyltransferase, and similar proteins",
+                    "accession": "G3DSA:3.30.360.10",
+                    "name": None,
+                    "description": "Dihydrodipicolinate Reductase; domain 2",
+                    "type": "Homologous_superfamily",
+                    "signatureLibraryRelease": {
+                        "library": "CATH-Gene3D",
+                        "version": "4.3.0",
+                    },
+                    "entry": {
+                        "accession": "IPR064897",
+                        "name": "DapB-like_C_sf",
+                        "description": "4-hydroxy-tetrahydrodipicolinate reductase-like, C-terminal domain superfamily",
+                        "type": "Homologous_superfamily",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "1obfO02",
+                "score": 484.0,
+                "evalue": 7.6e-145,
+                "locations": [
+                    {
+                        "start": 157,
+                        "end": 322,
+                        "hmmStart": 1,
+                        "hmmEnd": 324,
+                        "hmmLength": 325,
+                        "evalue": 8.5e-145,
+                        "score": 483.8,
+                        "location-fragments": [
+                            {"start": 157, "end": 322, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 3,
+                        "envelopeEnd": 332,
+                    }
+                ],
+                "source": "CATH-Gene3D",
+            },
+            {
+                "signature": {
+                    "accession": "cd18126",
+                    "name": "GAPDH_I_C",
+                    "description": "C-terminal catalytic domain of type I glyceraldehyde-3-phosphate dehydrogenase (GAPDH) and similar proteins",
                     "type": "Domain",
                     "signatureLibraryRelease": {"library": "CDD", "version": "3.21"},
                     "entry": None,
                 },
-                "model-ac": "cd05403",
+                "model-ac": "cd18126",
                 "locations": [
                     {
-                        "start": 8,
-                        "end": 73,
-                        "evalue": 0.000495069,
-                        "score": 36.6259,
+                        "start": 158,
+                        "end": 323,
+                        "evalue": 2.36785e-101,
+                        "score": 293.978,
                         "location-fragments": [
-                            {"start": 8, "end": 73, "dc-status": "CONTINUOUS"}
+                            {"start": 158, "end": 323, "dc-status": "CONTINUOUS"}
                         ],
                         "sites": [
                             {
-                                "description": "active site",
-                                "numLocations": 8,
+                                "description": "NAD binding site",
+                                "numLocations": 3,
                                 "siteLocations": [
-                                    {"start": 43, "end": 43, "residue": "S"},
-                                    {"start": 46, "end": 46, "residue": "D"},
-                                    {"start": 33, "end": 33, "residue": "S"},
-                                    {"start": 44, "end": 44, "residue": "D"},
-                                    {"start": 31, "end": 31, "residue": "T"},
-                                    {"start": 32, "end": 32, "residue": "G"},
-                                    {"start": 36, "end": 36, "residue": "R"},
-                                    {"start": 73, "end": 73, "residue": "P"},
+                                    {"start": 158, "end": 158, "residue": "C"},
+                                    {"start": 188, "end": 188, "residue": "T"},
+                                    {"start": 322, "end": 322, "residue": "N"},
                                 ],
                             },
                             {
-                                "description": "NTP binding site",
-                                "numLocations": 7,
+                                "description": "tetramer interface",
+                                "numLocations": 56,
                                 "siteLocations": [
-                                    {"start": 44, "end": 44, "residue": "D"},
-                                    {"start": 43, "end": 43, "residue": "S"},
-                                    {"start": 46, "end": 46, "residue": "D"},
-                                    {"start": 33, "end": 33, "residue": "S"},
-                                    {"start": 31, "end": 31, "residue": "T"},
-                                    {"start": 32, "end": 32, "residue": "G"},
-                                    {"start": 36, "end": 36, "residue": "R"},
+                                    {"start": 177, "end": 177, "residue": "E"},
+                                    {"start": 178, "end": 178, "residue": "S"},
+                                    {"start": 179, "end": 179, "residue": "G"},
+                                    {"start": 180, "end": 180, "residue": "L"},
+                                    {"start": 181, "end": 181, "residue": "M"},
+                                    {"start": 182, "end": 182, "residue": "T"},
+                                    {"start": 184, "end": 184, "residue": "I"},
+                                    {"start": 187, "end": 187, "residue": "F"},
+                                    {"start": 188, "end": 188, "residue": "T"},
+                                    {"start": 189, "end": 189, "residue": "N"},
+                                    {"start": 191, "end": 191, "residue": "Q"},
+                                    {"start": 192, "end": 192, "residue": "V"},
+                                    {"start": 193, "end": 193, "residue": "L"},
+                                    {"start": 194, "end": 194, "residue": "T"},
+                                    {"start": 195, "end": 195, "residue": "D"},
+                                    {"start": 196, "end": 196, "residue": "V"},
+                                    {"start": 197, "end": 197, "residue": "Y"},
+                                    {"start": 201, "end": 201, "residue": "K"},
+                                    {"start": 202, "end": 202, "residue": "R"},
+                                    {"start": 204, "end": 204, "residue": "A"},
+                                    {"start": 205, "end": 205, "residue": "R"},
+                                    {"start": 207, "end": 207, "residue": "A"},
+                                    {"start": 208, "end": 208, "residue": "V"},
+                                    {"start": 209, "end": 209, "residue": "S"},
+                                    {"start": 210, "end": 210, "residue": "S"},
+                                    {"start": 211, "end": 211, "residue": "M"},
+                                    {"start": 212, "end": 212, "residue": "I"},
+                                    {"start": 213, "end": 213, "residue": "P"},
+                                    {"start": 231, "end": 231, "residue": "G"},
+                                    {"start": 232, "end": 232, "residue": "R"},
+                                    {"start": 234, "end": 234, "residue": "D"},
+                                    {"start": 235, "end": 235, "residue": "G"},
+                                    {"start": 236, "end": 236, "residue": "F"},
+                                    {"start": 238, "end": 238, "residue": "M"},
+                                    {"start": 240, "end": 240, "residue": "V"},
+                                    {"start": 241, "end": 241, "residue": "P"},
+                                    {"start": 242, "end": 242, "residue": "T"},
+                                    {"start": 243, "end": 243, "residue": "I"},
+                                    {"start": 245, "end": 245, "residue": "V"},
+                                    {"start": 249, "end": 249, "residue": "D"},
+                                    {"start": 251, "end": 251, "residue": "T"},
+                                    {"start": 253, "end": 253, "residue": "V"},
+                                    {"start": 284, "end": 284, "residue": "L"},
+                                    {"start": 285, "end": 285, "residue": "P"},
+                                    {"start": 286, "end": 286, "residue": "L"},
+                                    {"start": 287, "end": 287, "residue": "V"},
+                                    {"start": 288, "end": 288, "residue": "S"},
+                                    {"start": 289, "end": 289, "residue": "I"},
+                                    {"start": 290, "end": 290, "residue": "D"},
+                                    {"start": 301, "end": 301, "residue": "D"},
+                                    {"start": 303, "end": 303, "residue": "S"},
+                                    {"start": 304, "end": 304, "residue": "Q"},
+                                    {"start": 311, "end": 311, "residue": "G"},
+                                    {"start": 313, "end": 313, "residue": "L"},
+                                    {"start": 315, "end": 315, "residue": "K"},
+                                    {"start": 319, "end": 319, "residue": "W"},
                                 ],
                             },
                         ],
@@ -96,36 +175,180 @@ matches = [
             },
             {
                 "signature": {
-                    "accession": "PF18765",
-                    "name": "Polbeta",
-                    "description": "Polymerase beta, Nucleotidyltransferase",
+                    "accession": "cd05214",
+                    "name": "GAPDH_I_N",
+                    "description": "N-terminal NAD(P)-binding domain of type I glyceraldehyde-3-phosphate dehydrogenase (GAPDH) and similar proteins",
                     "type": "Domain",
-                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.0"},
+                    "signatureLibraryRelease": {"library": "CDD", "version": "3.21"},
+                    "entry": None,
+                },
+                "model-ac": "cd05214",
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 157,
+                        "evalue": 2.08401e-80,
+                        "score": 240.373,
+                        "location-fragments": [
+                            {"start": 3, "end": 157, "dc-status": "CONTINUOUS"}
+                        ],
+                        "sites": [
+                            {
+                                "description": "NAD(P) binding site",
+                                "numLocations": 19,
+                                "siteLocations": [
+                                    {"start": 8, "end": 8, "residue": "N"},
+                                    {"start": 9, "end": 9, "residue": "G"},
+                                    {"start": 10, "end": 10, "residue": "Y"},
+                                    {"start": 11, "end": 11, "residue": "G"},
+                                    {"start": 12, "end": 12, "residue": "R"},
+                                    {"start": 13, "end": 13, "residue": "I"},
+                                    {"start": 39, "end": 39, "residue": "N"},
+                                    {"start": 40, "end": 40, "residue": "A"},
+                                    {"start": 41, "end": 41, "residue": "M"},
+                                    {"start": 42, "end": 42, "residue": "G"},
+                                    {"start": 83, "end": 83, "residue": "T"},
+                                    {"start": 84, "end": 84, "residue": "R"},
+                                    {"start": 102, "end": 102, "residue": "C"},
+                                    {"start": 103, "end": 103, "residue": "S"},
+                                    {"start": 104, "end": 104, "residue": "G"},
+                                    {"start": 105, "end": 105, "residue": "K"},
+                                    {"start": 106, "end": 106, "residue": "F"},
+                                    {"start": 126, "end": 126, "residue": "S"},
+                                    {"start": 127, "end": 127, "residue": "A"},
+                                ],
+                            },
+                            {
+                                "description": "tetramer interface",
+                                "numLocations": 10,
+                                "siteLocations": [
+                                    {"start": 12, "end": 12, "residue": "R"},
+                                    {"start": 15, "end": 15, "residue": "R"},
+                                    {"start": 46, "end": 46, "residue": "I"},
+                                    {"start": 49, "end": 49, "residue": "H"},
+                                    {"start": 50, "end": 50, "residue": "L"},
+                                    {"start": 52, "end": 52, "residue": "Q"},
+                                    {"start": 53, "end": 53, "residue": "Y"},
+                                    {"start": 54, "end": 54, "residue": "D"},
+                                    {"start": 55, "end": 55, "residue": "S"},
+                                    {"start": 59, "end": 59, "residue": "R"},
+                                ],
+                            },
+                        ],
+                    }
+                ],
+                "source": "CDD",
+            },
+            {
+                "signature": {
+                    "accession": "PTHR43148",
+                    "name": None,
+                    "description": "GLYCERALDEHYDE-3-PHOSPHATE DEHYDROGENASE 2",
+                    "type": "Family",
+                    "signatureLibraryRelease": {
+                        "library": "PANTHER",
+                        "version": "19.0",
+                    },
                     "entry": {
-                        "accession": "IPR041633",
-                        "name": "Polbeta",
-                        "description": "Polymerase beta, nucleotidyltransferase",
+                        "accession": "IPR020831",
+                        "name": "GlycerAld/Erythrose_P_DH",
+                        "description": "Glyceraldehyde/Erythrose phosphate dehydrogenase family",
+                        "type": "Family",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "PTHR43148",
+                "ancestralNode": None,
+                "evalue": 4.1e-129,
+                "score": 442.0,
+                "locations": [
+                    {
+                        "start": 2,
+                        "end": 337,
+                        "evalue": 4.1e-129,
+                        "score": 442.0,
+                        "hmmStart": 5,
+                        "hmmEnd": 338,
+                        "hmmLength": 343,
+                        "hmmBounds": "INCOMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                        "location-fragments": [
+                            {"start": 2, "end": 337, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "PANTHER",
+            },
+            {
+                "signature": {
+                    "accession": "PF02800",
+                    "name": "Gp_dh_C",
+                    "description": "Glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain",
+                    "type": "Domain",
+                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.2"},
+                    "entry": {
+                        "accession": "IPR020829",
+                        "name": "GlycerAld_3-P_DH_cat",
+                        "description": "Glyceraldehyde 3-phosphate dehydrogenase, catalytic domain",
                         "type": "Domain",
                         "parent": None,
                     },
                 },
-                "model-ac": "PF18765",
-                "score": 29.1,
-                "evalue": 0.0029,
+                "model-ac": "PF02800",
+                "score": 225.2,
+                "evalue": 1.4e-63,
                 "locations": [
                     {
-                        "start": 18,
-                        "end": 69,
-                        "hmmStart": 6,
-                        "hmmEnd": 55,
-                        "hmmLength": 93,
-                        "evalue": 0.0052,
-                        "score": 28.2,
+                        "start": 157,
+                        "end": 322,
+                        "hmmStart": 1,
+                        "hmmEnd": 165,
+                        "hmmLength": 165,
+                        "evalue": 2e-63,
+                        "score": 224.6,
                         "location-fragments": [
-                            {"start": 18, "end": 69, "dc-status": "CONTINUOUS"}
+                            {"start": 157, "end": 322, "dc-status": "CONTINUOUS"}
                         ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 8,
+                        "hmmBounds": "COMPLETE",
+                        "envelopeStart": 157,
+                        "envelopeEnd": 322,
+                    }
+                ],
+                "source": "Pfam",
+            },
+            {
+                "signature": {
+                    "accession": "PF00044",
+                    "name": "Gp_dh_N",
+                    "description": "Glyceraldehyde 3-phosphate dehydrogenase, NAD binding domain",
+                    "type": "Domain",
+                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.2"},
+                    "entry": {
+                        "accession": "IPR020828",
+                        "name": "GlycerAld_3-P_DH_NAD(P)-bd",
+                        "description": "Glyceraldehyde 3-phosphate dehydrogenase, NAD(P) binding domain",
+                        "type": "Domain",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "PF00044",
+                "score": 124.3,
+                "evalue": 7.1e-33,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 109,
+                        "hmmStart": 1,
+                        "hmmEnd": 101,
+                        "hmmLength": 101,
+                        "evalue": 1.5e-32,
+                        "score": 123.2,
+                        "location-fragments": [
+                            {"start": 3, "end": 109, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "COMPLETE",
+                        "envelopeStart": 3,
                         "envelopeEnd": 109,
                     }
                 ],
@@ -133,540 +356,1083 @@ matches = [
             },
             {
                 "signature": {
-                    "accession": "SSF81301",
+                    "accession": "PIRSF000149",
+                    "name": "GAP_DH",
+                    "description": "Glyceraldehyde-3-phosphate dehydrogenase",
+                    "type": "Family",
+                    "signatureLibraryRelease": {"library": "PIRSF", "version": "3.10"},
+                    "entry": {
+                        "accession": "IPR020831",
+                        "name": "GlycerAld/Erythrose_P_DH",
+                        "description": "Glyceraldehyde/Erythrose phosphate dehydrogenase family",
+                        "type": "Family",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "PIRSF000149",
+                "score": 432.2,
+                "evalue": 3.6e-130,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 338,
+                        "hmmStart": 1,
+                        "hmmEnd": 337,
+                        "hmmLength": 341,
+                        "evalue": 3.6e-130,
+                        "score": 432.2,
+                        "location-fragments": [
+                            {"start": 1, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                    }
+                ],
+                "source": "PIRSF",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSR000149-1",
+                    "name": "PIRSR000149-1",
+                    "description": None,
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "PIRSR",
+                        "version": "2025_05",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "PIRSR000149-1",
+                "score": 432.8,
+                "evalue": 2.7e-130,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 338,
+                        "hmmStart": 1,
+                        "hmmEnd": 337,
+                        "hmmLength": 341,
+                        "evalue": 2.7e-130,
+                        "score": 432.8,
+                        "location-fragments": [
+                            {"start": 1, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                        "sites": [
+                            {
+                                "description": "ACT_SITE: Nucleophile",
+                                "numLocations": 1,
+                                "siteLocations": [
+                                    {"start": 158, "end": 158, "residue": "C"}
+                                ],
+                            }
+                        ],
+                    }
+                ],
+                "source": "PIRSR",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSR000149-2",
+                    "name": "PIRSR000149-2",
+                    "description": None,
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "PIRSR",
+                        "version": "2025_05",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "PIRSR000149-2",
+                "score": 432.8,
+                "evalue": 2.7e-130,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 338,
+                        "hmmStart": 1,
+                        "hmmEnd": 337,
+                        "hmmLength": 341,
+                        "evalue": 2.7e-130,
+                        "score": 432.8,
+                        "location-fragments": [
+                            {"start": 1, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                        "sites": [
+                            {
+                                "description": "REGION: Glyceraldehyde 3-phosphate binding",
+                                "numLocations": 2,
+                                "siteLocations": [
+                                    {"start": 157, "end": 159, "residue": "SCT"},
+                                    {"start": 216, "end": 217, "residue": "TG"},
+                                ],
+                            },
+                            {
+                                "description": "BINDING: Glyceraldehyde 3-phosphate",
+                                "numLocations": 2,
+                                "siteLocations": [
+                                    {"start": 188, "end": 188, "residue": "T"},
+                                    {"start": 239, "end": 239, "residue": "R"},
+                                ],
+                            },
+                        ],
+                    }
+                ],
+                "source": "PIRSR",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSR000149-3",
+                    "name": "PIRSR000149-3",
+                    "description": None,
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "PIRSR",
+                        "version": "2025_05",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "PIRSR000149-3",
+                "score": 432.8,
+                "evalue": 2.7e-130,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 338,
+                        "hmmStart": 1,
+                        "hmmEnd": 337,
+                        "hmmLength": 341,
+                        "evalue": 2.7e-130,
+                        "score": 432.8,
+                        "location-fragments": [
+                            {"start": 1, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                        "sites": [
+                            {
+                                "description": "BINDING: NAD",
+                                "numLocations": 2,
+                                "siteLocations": [
+                                    {"start": 126, "end": 126, "residue": "S"},
+                                    {"start": 322, "end": 322, "residue": "N"},
+                                ],
+                            },
+                            {
+                                "description": "NP_BIND: NAD",
+                                "numLocations": 1,
+                                "siteLocations": [
+                                    {"start": 12, "end": 13, "residue": "RI"}
+                                ],
+                            },
+                            {
+                                "description": "BINDING: NAD; via carbonyl oxygen",
+                                "numLocations": 1,
+                                "siteLocations": [
+                                    {"start": 84, "end": 84, "residue": "R"}
+                                ],
+                            },
+                        ],
+                    }
+                ],
+                "source": "PIRSR",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSR000149-4",
+                    "name": "PIRSR000149-4",
+                    "description": None,
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "PIRSR",
+                        "version": "2025_05",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "PIRSR000149-4",
+                "score": 432.8,
+                "evalue": 2.7e-130,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 338,
+                        "hmmStart": 1,
+                        "hmmEnd": 337,
+                        "hmmLength": 341,
+                        "evalue": 2.7e-130,
+                        "score": 432.8,
+                        "location-fragments": [
+                            {"start": 1, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 1,
+                        "envelopeEnd": 340,
+                        "sites": [
+                            {
+                                "description": "SITE: Activates thiol group during catalysis",
+                                "numLocations": 1,
+                                "siteLocations": [
+                                    {"start": 185, "end": 185, "residue": "H"}
+                                ],
+                            }
+                        ],
+                    }
+                ],
+                "source": "PIRSR",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSR025648-1",
+                    "name": "PIRSR025648-1",
+                    "description": None,
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "PIRSR",
+                        "version": "2025_05",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "PIRSR025648-1",
+                "score": 14.7,
+                "evalue": 0.004,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 38,
+                        "hmmStart": 2,
+                        "hmmEnd": 31,
+                        "hmmLength": 245,
+                        "evalue": 0.004,
+                        "score": 14.7,
+                        "location-fragments": [
+                            {"start": 3, "end": 38, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "INCOMPLETE",
+                        "envelopeStart": 2,
+                        "envelopeEnd": 57,
+                        "sites": [
+                            {
+                                "description": "NP_BIND: NADP",
+                                "numLocations": 1,
+                                "siteLocations": [
+                                    {"start": 10, "end": 13, "residue": "YGRI"}
+                                ],
+                            }
+                        ],
+                    }
+                ],
+                "source": "PIRSR",
+            },
+            {
+                "signature": {
+                    "accession": "PR00078",
+                    "name": "G3PDHDRGNASE",
+                    "description": None,
+                    "type": "Family",
+                    "signatureLibraryRelease": {"library": "PRINTS", "version": "42.0"},
+                    "entry": {
+                        "accession": "IPR020831",
+                        "name": "GlycerAld/Erythrose_P_DH",
+                        "description": "Glyceraldehyde/Erythrose phosphate dehydrogenase family",
+                        "type": "Family",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "PR00078",
+                "evalue": 1.4e-37,
+                "graphscan": "IIIII",
+                "locations": [
+                    {
+                        "start": 115,
+                        "end": 128,
+                        "pvalue": 69.02,
+                        "score": 1.41e-08,
+                        "motifNumber": 1,
+                        "location-fragments": [
+                            {"start": 115, "end": 128, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                    {
+                        "start": 152,
+                        "end": 170,
+                        "pvalue": 77.38,
+                        "score": 4.63e-12,
+                        "motifNumber": 2,
+                        "location-fragments": [
+                            {"start": 152, "end": 170, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                    {
+                        "start": 179,
+                        "end": 195,
+                        "pvalue": 58.39,
+                        "score": 2.3e-08,
+                        "motifNumber": 3,
+                        "location-fragments": [
+                            {"start": 179, "end": 195, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                    {
+                        "start": 235,
+                        "end": 252,
+                        "pvalue": 68.73,
+                        "score": 3.51e-11,
+                        "motifNumber": 4,
+                        "location-fragments": [
+                            {"start": 235, "end": 252, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                    {
+                        "start": 275,
+                        "end": 290,
+                        "pvalue": 50.39,
+                        "score": 2.58e-06,
+                        "motifNumber": 5,
+                        "location-fragments": [
+                            {"start": 275, "end": 290, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                ],
+                "source": "PRINTS",
+            },
+            {
+                "signature": {
+                    "accession": "G3DSA:3.40.50.720:FF:000001",
                     "name": None,
-                    "description": "Nucleotidyltransferase",
+                    "description": "Glyceraldehyde-3-phosphate dehydrogenase",
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "CATH-FunFam",
+                        "version": "4.3.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "3.40.50.720-FF-000001",
+                "score": 192.6,
+                "evalue": 1.3e-56,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 161,
+                        "hmmStart": 1,
+                        "hmmEnd": 154,
+                        "hmmLength": 161,
+                        "evalue": 3.6e-56,
+                        "score": 191.2,
+                        "location-fragments": [
+                            {"start": 3, "end": 161, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 3,
+                        "envelopeEnd": 165,
+                    }
+                ],
+                "source": "CATH-FunFam",
+            },
+            {
+                "signature": {
+                    "accession": "G3DSA:3.30.360.10:FF:000002",
+                    "name": None,
+                    "description": "Glyceraldehyde-3-phosphate dehydrogenase",
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "CATH-FunFam",
+                        "version": "4.3.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "3.30.360.10-FF-000002",
+                "score": 240.3,
+                "evalue": 3.9e-71,
+                "locations": [
+                    {
+                        "start": 162,
+                        "end": 322,
+                        "hmmStart": 1,
+                        "hmmEnd": 166,
+                        "hmmLength": 166,
+                        "evalue": 5.9e-71,
+                        "score": 239.7,
+                        "location-fragments": [
+                            {"start": 162, "end": 322, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "COMPLETE",
+                        "envelopeStart": 157,
+                        "envelopeEnd": 322,
+                    }
+                ],
+                "source": "CATH-FunFam",
+            },
+            {
+                "signature": {
+                    "accession": "PS00071",
+                    "name": "GAPDH",
+                    "description": "Glyceraldehyde 3-phosphate dehydrogenase active site",
+                    "type": "Conserved_site",
+                    "signatureLibraryRelease": {
+                        "library": "PROSITE patterns",
+                        "version": "2026_01",
+                    },
+                    "entry": {
+                        "accession": "IPR020830",
+                        "name": "GlycerAld_3-P_DH_AS",
+                        "description": "Glyceraldehyde 3-phosphate dehydrogenase, active site",
+                        "type": "Active_site",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "PS00071",
+                "locations": [
+                    {
+                        "start": 156,
+                        "end": 163,
+                        "cigarAlignment": "6M1I1M",
+                        "location-fragments": [
+                            {"start": 156, "end": 163, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "PROSITE patterns",
+            },
+            {
+                "signature": {
+                    "accession": "SSF55347",
+                    "name": None,
+                    "description": "Glyceraldehyde-3-phosphate dehydrogenase-like, C-terminal domain",
                     "type": "Homologous_superfamily",
                     "signatureLibraryRelease": {
                         "library": "SUPERFAMILY",
                         "version": "1.75",
                     },
                     "entry": {
-                        "accession": "IPR043519",
-                        "name": "NT_sf",
-                        "description": "Nucleotidyltransferase superfamily",
+                        "accession": "IPR064897",
+                        "name": "DapB-like_C_sf",
+                        "description": "4-hydroxy-tetrahydrodipicolinate reductase-like, C-terminal domain superfamily",
                         "type": "Homologous_superfamily",
                         "parent": None,
                     },
                 },
-                "model-ac": "0047842",
+                "model-ac": "0046978",
                 "locations": [
                     {
-                        "start": 8,
-                        "end": 108,
-                        "evalue": 9e-12,
-                        "hmmLength": 125,
+                        "start": 158,
+                        "end": 321,
+                        "evalue": 2.83e-67,
+                        "hmmLength": 169,
                         "location-fragments": [
-                            {"start": 8, "end": 108, "dc-status": "CONTINUOUS"}
+                            {"start": 158, "end": 321, "dc-status": "CONTINUOUS"}
                         ],
                     }
                 ],
                 "source": "SUPERFAMILY",
             },
+            {
+                "signature": {
+                    "accession": "SSF51735",
+                    "name": None,
+                    "description": "NAD(P)-binding Rossmann-fold domains",
+                    "type": "Homologous_superfamily",
+                    "signatureLibraryRelease": {
+                        "library": "SUPERFAMILY",
+                        "version": "1.75",
+                    },
+                    "entry": {
+                        "accession": "IPR036291",
+                        "name": "NAD(P)-bd_dom_sf",
+                        "description": "NAD(P)-binding domain superfamily",
+                        "type": "Homologous_superfamily",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "0047742",
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 177,
+                        "evalue": 1.18e-58,
+                        "hmmLength": 191,
+                        "location-fragments": [
+                            {"start": 1, "end": 177, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "SUPERFAMILY",
+            },
+            {
+                "signature": {
+                    "accession": "TIGR01534",
+                    "name": "GAPDH-I",
+                    "description": "glyceraldehyde-3-phosphate dehydrogenase, type I",
+                    "type": "Family",
+                    "signatureLibraryRelease": {
+                        "library": "NCBIFAM",
+                        "version": "20.0",
+                    },
+                    "entry": {
+                        "accession": "IPR006424",
+                        "name": "Glyceraldehyde-3-P_DH_1",
+                        "description": "Glyceraldehyde-3-phosphate dehydrogenase, type I",
+                        "type": "Family",
+                        "parent": "IPR020831",
+                    },
+                },
+                "model-ac": "TIGR01534",
+                "score": 419.6,
+                "evalue": 2.8e-122,
+                "locations": [
+                    {
+                        "start": 4,
+                        "end": 331,
+                        "hmmStart": 1,
+                        "hmmEnd": 329,
+                        "hmmLength": 330,
+                        "evalue": 3.1e-122,
+                        "score": 419.4,
+                        "location-fragments": [
+                            {"start": 4, "end": 331, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "N_TERMINAL_COMPLETE",
+                        "envelopeStart": 4,
+                        "envelopeEnd": 332,
+                    }
+                ],
+                "source": "NCBIFAM",
+            },
+            {
+                "signature": {
+                    "accession": "SM00846",
+                    "name": "Gp_dh_N",
+                    "description": "Glyceraldehyde 3-phosphate dehydrogenase, NAD binding domain",
+                    "type": "Domain",
+                    "signatureLibraryRelease": {"library": "SMART", "version": "9.0"},
+                    "entry": {
+                        "accession": "IPR020828",
+                        "name": "GlycerAld_3-P_DH_NAD(P)-bd",
+                        "description": "Glyceraldehyde 3-phosphate dehydrogenase, NAD(P) binding domain",
+                        "type": "Domain",
+                        "parent": None,
+                    },
+                },
+                "model-ac": "SM00846",
+                "score": 305.4,
+                "evalue": 4.1e-87,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 158,
+                        "hmmStart": 1,
+                        "hmmEnd": 183,
+                        "hmmLength": 183,
+                        "evalue": 4.1e-87,
+                        "score": 305.4,
+                        "location-fragments": [
+                            {"start": 3, "end": 158, "dc-status": "CONTINUOUS"}
+                        ],
+                        "hmmBounds": "COMPLETE",
+                    }
+                ],
+                "source": "SMART",
+            },
+            {
+                "signature": {
+                    "accession": "TIGR01534",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "17.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 4,
+                        "end": 332,
+                        "location-fragments": [
+                            {"start": 4, "end": 332, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99992085,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PF02800",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "37.3",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 163,
+                        "end": 320,
+                        "location-fragments": [
+                            {"start": 163, "end": 320, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99999183,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PF00044",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "37.3",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 108,
+                        "location-fragments": [
+                            {"start": 3, "end": 108, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99998176,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PR00078",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "42.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 115,
+                        "end": 128,
+                        "location-fragments": [
+                            {"start": 115, "end": 128, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9997654,
+                    },
+                    {
+                        "start": 152,
+                        "end": 170,
+                        "location-fragments": [
+                            {"start": 152, "end": 170, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99980533,
+                    },
+                    {
+                        "start": 179,
+                        "end": 195,
+                        "location-fragments": [
+                            {"start": 179, "end": 195, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9999727,
+                    },
+                    {
+                        "start": 235,
+                        "end": 252,
+                        "location-fragments": [
+                            {"start": 235, "end": 252, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99985856,
+                    },
+                    {
+                        "start": 275,
+                        "end": 290,
+                        "location-fragments": [
+                            {"start": 275, "end": 290, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99996096,
+                    },
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "SM00846",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "9.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 158,
+                        "location-fragments": [
+                            {"start": 3, "end": 158, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9999982,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PTHR43148",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "19.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 2,
+                        "end": 338,
+                        "location-fragments": [
+                            {"start": 2, "end": 338, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9994482,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "cd18126",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "3.21",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 158,
+                        "end": 323,
+                        "location-fragments": [
+                            {"start": 158, "end": 323, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99997944,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "cd05214",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "3.21",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 157,
+                        "location-fragments": [
+                            {"start": 3, "end": 157, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9991242,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PIRSF000149",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "3.10",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 340,
+                        "location-fragments": [
+                            {"start": 1, "end": 340, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99996567,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "PS00071",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "2025_01",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 156,
+                        "end": 163,
+                        "location-fragments": [
+                            {"start": 156, "end": 163, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99995863,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "SSF51735",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "1.75",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 1,
+                        "end": 180,
+                        "location-fragments": [
+                            {"start": 1, "end": 180, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9998462,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "SSF55347",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "1.75",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 158,
+                        "end": 321,
+                        "location-fragments": [
+                            {"start": 158, "end": 321, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99985343,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "G3DSA:3.40.50.720",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "4.3.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 3,
+                        "end": 332,
+                        "location-fragments": [
+                            {"start": 3, "end": 332, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99995095,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
         ],
     },
     {
-        "md5": "00025522F88ADD2160113CA157542E21",
+        "md5": "1151C9D365EC1251942B41AF9C5E8B47",
         "matches": [
             {
                 "signature": {
-                    "accession": "G3DSA:1.10.520.10",
-                    "name": None,
-                    "description": None,
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
+                    "accession": "PF07617",
+                    "name": "DUF1579",
+                    "description": "Protein of unknown function (DUF1579)",
+                    "type": "Domain",
+                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.2"},
+                    "entry": {
+                        "accession": "IPR011473",
+                        "name": "DUF1579",
+                        "description": "Protein of unknown function DUF1579",
+                        "type": "Family",
+                        "parent": None,
                     },
-                    "entry": None,
                 },
-                "model-ac": "5sxwA03",
-                "score": 555.5,
-                "evalue": 0.0,
+                "model-ac": "PF07617",
+                "score": 62.7,
+                "evalue": 1.2e-13,
                 "locations": [
                     {
-                        "start": 454,
-                        "end": 756,
-                        "hmmStart": 1,
-                        "hmmEnd": 304,
-                        "hmmLength": 182,
-                        "evalue": 0.0,
-                        "score": 492.2,
+                        "start": 1,
+                        "end": 88,
+                        "hmmStart": 67,
+                        "hmmEnd": 155,
+                        "hmmLength": 155,
+                        "evalue": 1.3e-13,
+                        "score": 62.6,
                         "location-fragments": [
-                            {"start": 454, "end": 608, "dc-status": "C_TERMINAL_DISC"},
-                            {"start": 733, "end": 756, "dc-status": "N_TERMINAL_DISC"},
-                        ],
-                        "hmmBounds": "N_TERMINAL_COMPLETE",
-                        "envelopeStart": 454,
-                        "envelopeEnd": 756,
-                    }
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.520.10",
-                    "name": None,
-                    "description": None,
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "3wxoA01",
-                "score": 781.3,
-                "evalue": 0.0,
-                "locations": [
-                    {
-                        "start": 31,
-                        "end": 452,
-                        "hmmStart": 1,
-                        "hmmEnd": 406,
-                        "hmmLength": 211,
-                        "evalue": 0.0,
-                        "score": 738.7,
-                        "location-fragments": [
-                            {"start": 31, "end": 193, "dc-status": "C_TERMINAL_DISC"},
-                            {"start": 418, "end": 452, "dc-status": "N_TERMINAL_DISC"},
+                            {"start": 1, "end": 88, "dc-status": "CONTINUOUS"}
                         ],
                         "hmmBounds": "C_TERMINAL_COMPLETE",
-                        "envelopeStart": 30,
-                        "envelopeEnd": 452,
+                        "envelopeStart": 1,
+                        "envelopeEnd": 88,
                     }
                 ],
-                "source": "CATH-Gene3D",
+                "source": "Pfam",
             },
             {
                 "signature": {
-                    "accession": "G3DSA:1.10.420.10",
+                    "accession": "SSF50814",
                     "name": None,
-                    "description": "Peroxidase, domain 2",
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "1.75",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 4,
+                        "end": 88,
+                        "location-fragments": [
+                            {"start": 4, "end": 88, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9978031,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "G3DSA:2.40.128.20",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "4.3.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 4,
+                        "end": 88,
+                        "location-fragments": [
+                            {"start": 4, "end": 88, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9574764,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+        ],
+    },
+    {
+        "md5": "118ED87201FCD525827B2D2B42E1CB78",
+        "matches": [
+            {
+                "signature": {
+                    "accession": "G3DSA:3.30.1330.60",
+                    "name": None,
+                    "description": "OmpA-like domain",
                     "type": "Homologous_superfamily",
                     "signatureLibraryRelease": {
                         "library": "CATH-Gene3D",
                         "version": "4.3.0",
                     },
-                    "entry": None,
-                },
-                "model-ac": "5sxwA04",
-                "score": 555.5,
-                "evalue": 0.0,
-                "locations": [
-                    {
-                        "start": 609,
-                        "end": 732,
-                        "hmmStart": 1,
-                        "hmmEnd": 304,
-                        "hmmLength": 124,
-                        "evalue": 0.0,
-                        "score": 492.2,
-                        "location-fragments": [
-                            {"start": 609, "end": 732, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 454,
-                        "envelopeEnd": 756,
-                    }
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.420.10",
-                    "name": None,
-                    "description": "Peroxidase, domain 2",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "3wxoA02",
-                "score": 781.3,
-                "evalue": 0.0,
-                "locations": [
-                    {
-                        "start": 194,
-                        "end": 417,
-                        "hmmStart": 1,
-                        "hmmEnd": 406,
-                        "hmmLength": 207,
-                        "evalue": 0.0,
-                        "score": 738.7,
-                        "location-fragments": [
-                            {"start": 194, "end": 417, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 30,
-                        "envelopeEnd": 452,
-                    }
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.520.10:FF:000002",
-                    "name": None,
-                    "description": "Catalase-peroxidase",
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-FunFam",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "1.10.520.10-FF-000002",
-                "score": 419.9,
-                "evalue": 5.7e-126,
-                "locations": [
-                    {
-                        "start": 29,
-                        "end": 203,
-                        "hmmStart": 1,
-                        "hmmEnd": 168,
-                        "hmmLength": 200,
-                        "evalue": 1.9e-97,
-                        "score": 326.8,
-                        "location-fragments": [
-                            {"start": 29, "end": 203, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "N_TERMINAL_COMPLETE",
-                        "envelopeStart": 29,
-                        "envelopeEnd": 203,
-                    }
-                ],
-                "source": "CATH-FunFam",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.420.10:FF:000002",
-                    "name": None,
-                    "description": "Catalase-peroxidase",
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-FunFam",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "1.10.420.10-FF-000002",
-                "score": 346.3,
-                "evalue": 1.7e-103,
-                "locations": [
-                    {
-                        "start": 194,
-                        "end": 417,
-                        "hmmStart": 1,
-                        "hmmEnd": 199,
-                        "hmmLength": 200,
-                        "evalue": 2.6e-103,
-                        "score": 345.7,
-                        "location-fragments": [
-                            {"start": 194, "end": 417, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "N_TERMINAL_COMPLETE",
-                        "envelopeStart": 194,
-                        "envelopeEnd": 417,
-                    }
-                ],
-                "source": "CATH-FunFam",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.420.10:FF:000004",
-                    "name": None,
-                    "description": "Catalase-peroxidase",
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-FunFam",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "1.10.420.10-FF-000004",
-                "score": 205.6,
-                "evalue": 7.8e-61,
-                "locations": [
-                    {
-                        "start": 609,
-                        "end": 732,
-                        "hmmStart": 1,
-                        "hmmEnd": 124,
-                        "hmmLength": 124,
-                        "evalue": 9.1e-58,
-                        "score": 195.7,
-                        "location-fragments": [
-                            {"start": 609, "end": 732, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "COMPLETE",
-                        "envelopeStart": 609,
-                        "envelopeEnd": 732,
-                    }
-                ],
-                "source": "CATH-FunFam",
-            },
-            {
-                "signature": {
-                    "accession": "cd08200",
-                    "name": "catalase_peroxidase_2",
-                    "description": "C-terminal non-catalytic domain of catalase-peroxidases",
-                    "type": "Domain",
-                    "signatureLibraryRelease": {"library": "CDD", "version": "3.21"},
-                    "entry": None,
-                },
-                "model-ac": "cd08200",
-                "locations": [
-                    {
-                        "start": 458,
-                        "end": 753,
-                        "evalue": 0.0,
-                        "score": 553.761,
-                        "location-fragments": [
-                            {"start": 458, "end": 753, "dc-status": "CONTINUOUS"}
-                        ],
-                        "sites": [],
-                    }
-                ],
-                "source": "CDD",
-            },
-            {
-                "signature": {
-                    "accession": "cd00649",
-                    "name": "catalase_peroxidase_1",
-                    "description": "N-terminal catalytic domain of catalase-peroxidases",
-                    "type": "Domain",
-                    "signatureLibraryRelease": {"library": "CDD", "version": "3.21"},
-                    "entry": None,
-                },
-                "model-ac": "cd00649",
-                "locations": [
-                    {
-                        "start": 26,
-                        "end": 454,
-                        "evalue": 0.0,
-                        "score": 810.767,
-                        "location-fragments": [
-                            {"start": 26, "end": 454, "dc-status": "CONTINUOUS"}
-                        ],
-                        "sites": [
-                            {
-                                "description": "heme binding site",
-                                "numLocations": 24,
-                                "siteLocations": [
-                                    {"start": 95, "end": 95, "residue": "L"},
-                                    {"start": 334, "end": 334, "residue": "S"},
-                                    {"start": 340, "end": 340, "residue": "W"},
-                                    {"start": 398, "end": 398, "residue": "S"},
-                                    {"start": 294, "end": 294, "residue": "T"},
-                                    {"start": 271, "end": 271, "residue": "F"},
-                                    {"start": 251, "end": 251, "residue": "P"},
-                                    {"start": 285, "end": 285, "residue": "I"},
-                                    {"start": 288, "end": 288, "residue": "G"},
-                                    {"start": 291, "end": 291, "residue": "F"},
-                                    {"start": 97, "end": 97, "residue": "I"},
-                                    {"start": 430, "end": 430, "residue": "W"},
-                                    {"start": 292, "end": 292, "residue": "G"},
-                                    {"start": 289, "end": 289, "residue": "H"},
-                                    {"start": 249, "end": 249, "residue": "V"},
-                                    {"start": 295, "end": 295, "residue": "H"},
-                                    {"start": 293, "end": 293, "residue": "K"},
-                                    {"start": 101, "end": 101, "residue": "W"},
-                                    {"start": 426, "end": 426, "residue": "F"},
-                                    {"start": 284, "end": 284, "residue": "L"},
-                                    {"start": 94, "end": 94, "residue": "G"},
-                                    {"start": 98, "end": 98, "residue": "R"},
-                                    {"start": 333, "end": 333, "residue": "T"},
-                                    {"start": 396, "end": 396, "residue": "L"},
-                                ],
-                            },
-                            {
-                                "description": "active site",
-                                "numLocations": 24,
-                                "siteLocations": [
-                                    {"start": 95, "end": 95, "residue": "L"},
-                                    {"start": 334, "end": 334, "residue": "S"},
-                                    {"start": 340, "end": 340, "residue": "W"},
-                                    {"start": 398, "end": 398, "residue": "S"},
-                                    {"start": 294, "end": 294, "residue": "T"},
-                                    {"start": 271, "end": 271, "residue": "F"},
-                                    {"start": 251, "end": 251, "residue": "P"},
-                                    {"start": 285, "end": 285, "residue": "I"},
-                                    {"start": 288, "end": 288, "residue": "G"},
-                                    {"start": 291, "end": 291, "residue": "F"},
-                                    {"start": 97, "end": 97, "residue": "I"},
-                                    {"start": 430, "end": 430, "residue": "W"},
-                                    {"start": 292, "end": 292, "residue": "G"},
-                                    {"start": 289, "end": 289, "residue": "H"},
-                                    {"start": 249, "end": 249, "residue": "V"},
-                                    {"start": 295, "end": 295, "residue": "H"},
-                                    {"start": 293, "end": 293, "residue": "K"},
-                                    {"start": 101, "end": 101, "residue": "W"},
-                                    {"start": 426, "end": 426, "residue": "F"},
-                                    {"start": 284, "end": 284, "residue": "L"},
-                                    {"start": 94, "end": 94, "residue": "G"},
-                                    {"start": 98, "end": 98, "residue": "R"},
-                                    {"start": 333, "end": 333, "residue": "T"},
-                                    {"start": 396, "end": 396, "residue": "L"},
-                                ],
-                            },
-                            {
-                                "description": "dimer interface",
-                                "numLocations": 39,
-                                "siteLocations": [
-                                    {"start": 27, "end": 27, "residue": "T"},
-                                    {"start": 316, "end": 316, "residue": "G"},
-                                    {"start": 84, "end": 84, "residue": "W"},
-                                    {"start": 198, "end": 198, "residue": "T"},
-                                    {"start": 187, "end": 187, "residue": "P"},
-                                    {"start": 151, "end": 151, "residue": "Q"},
-                                    {"start": 127, "end": 127, "residue": "N"},
-                                    {"start": 28, "end": 28, "residue": "H"},
-                                    {"start": 33, "end": 33, "residue": "W"},
-                                    {"start": 125, "end": 125, "residue": "P"},
-                                    {"start": 197, "end": 197, "residue": "M"},
-                                    {"start": 313, "end": 313, "residue": "E"},
-                                    {"start": 315, "end": 315, "residue": "Q"},
-                                    {"start": 317, "end": 317, "residue": "L"},
-                                    {"start": 140, "end": 140, "residue": "R"},
-                                    {"start": 32, "end": 32, "residue": "W"},
-                                    {"start": 36, "end": 36, "residue": "Q"},
-                                    {"start": 147, "end": 147, "residue": "K"},
-                                    {"start": 128, "end": 128, "residue": "S"},
-                                    {"start": 185, "end": 185, "residue": "W"},
-                                    {"start": 143, "end": 143, "residue": "W"},
-                                    {"start": 38, "end": 38, "residue": "R"},
-                                    {"start": 186, "end": 186, "residue": "E"},
-                                    {"start": 122, "end": 122, "residue": "R"},
-                                    {"start": 150, "end": 150, "residue": "G"},
-                                    {"start": 189, "end": 189, "residue": "Q"},
-                                    {"start": 29, "end": 29, "residue": "N"},
-                                    {"start": 199, "end": 199, "residue": "W"},
-                                    {"start": 312, "end": 312, "residue": "L"},
-                                    {"start": 26, "end": 26, "residue": "G"},
-                                    {"start": 191, "end": 191, "residue": "V"},
-                                    {"start": 308, "end": 308, "residue": "E"},
-                                    {"start": 192, "end": 192, "residue": "Y"},
-                                    {"start": 31, "end": 31, "residue": "D"},
-                                    {"start": 124, "end": 124, "residue": "A"},
-                                    {"start": 306, "end": 306, "residue": "E"},
-                                    {"start": 123, "end": 123, "residue": "F"},
-                                    {"start": 155, "end": 155, "residue": "W"},
-                                    {"start": 43, "end": 43, "residue": "H"},
-                                ],
-                            },
-                        ],
-                    }
-                ],
-                "source": "CDD",
-            },
-            {
-                "signature": {
-                    "accession": "TIGR00198",
-                    "name": "cat_per_HPI",
-                    "description": "catalase/peroxidase HPI",
-                    "type": "Family",
-                    "signatureLibraryRelease": {
-                        "library": "NCBIFAM",
-                        "version": "17.0",
-                    },
                     "entry": {
-                        "accession": "IPR000763",
-                        "name": "Catalase_peroxidase",
-                        "description": "Catalase-peroxidase haem",
-                        "type": "Family",
+                        "accession": "IPR036737",
+                        "name": "OmpA-like_sf",
+                        "description": "OmpA-like domain superfamily",
+                        "type": "Homologous_superfamily",
                         "parent": None,
                     },
                 },
-                "model-ac": "TIGR00198",
-                "score": 1216.2,
-                "evalue": 0.0,
+                "model-ac": "3khnB00",
+                "score": 38.9,
+                "evalue": 2.4e-09,
                 "locations": [
                     {
-                        "start": 16,
-                        "end": 757,
-                        "hmmStart": 3,
-                        "hmmEnd": 714,
-                        "hmmLength": 716,
-                        "evalue": 0.0,
-                        "score": 1214.9,
+                        "start": 157,
+                        "end": 312,
+                        "hmmStart": 10,
+                        "hmmEnd": 158,
+                        "hmmLength": 174,
+                        "evalue": 3.5e-09,
+                        "score": 38.4,
                         "location-fragments": [
-                            {"start": 16, "end": 757, "dc-status": "CONTINUOUS"}
+                            {"start": 157, "end": 312, "dc-status": "CONTINUOUS"}
                         ],
                         "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 14,
-                        "envelopeEnd": 757,
+                        "envelopeStart": 157,
+                        "envelopeEnd": 312,
                     }
                 ],
-                "source": "NCBIFAM",
-            },
-            {
-                "signature": {
-                    "accession": "NF011635",
-                    "name": "PRK15061.1",
-                    "description": "catalase/peroxidase",
-                    "type": "Family",
-                    "signatureLibraryRelease": {
-                        "library": "NCBIFAM",
-                        "version": "17.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "NF011635",
-                "score": 1288.6,
-                "evalue": 0.0,
-                "locations": [
-                    {
-                        "start": 14,
-                        "end": 756,
-                        "hmmStart": 4,
-                        "hmmEnd": 724,
-                        "hmmLength": 725,
-                        "evalue": 0.0,
-                        "score": 1288.3,
-                        "location-fragments": [
-                            {"start": 14, "end": 756, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 11,
-                        "envelopeEnd": 757,
-                    }
-                ],
-                "source": "NCBIFAM",
-            },
-            {
-                "signature": {
-                    "accession": "MF_01961",
-                    "name": "Catal_peroxid",
-                    "description": "Catalase-peroxidase [katG]",
-                    "type": "Family",
-                    "signatureLibraryRelease": {
-                        "library": "HAMAP",
-                        "version": "2025_01",
-                    },
-                    "entry": {
-                        "accession": "IPR000763",
-                        "name": "Catalase_peroxidase",
-                        "description": "Catalase-peroxidase haem",
-                        "type": "Family",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "MF_01961",
-                "locations": [
-                    {
-                        "start": 12,
-                        "end": 757,
-                        "cigarAlignment": "8M3D10M1D172M1D5M1D1M3I2M18I1M3I143M2D169M1D70M1D141M",
-                        "location-fragments": [
-                            {"start": 12, "end": 757, "dc-status": "CONTINUOUS"}
-                        ],
-                        "score": 41.887867,
-                    }
-                ],
-                "source": "HAMAP",
+                "source": "CATH-Gene3D",
             },
             {
                 "signature": {
@@ -683,10 +1449,10 @@ matches = [
                 "model-ac": "mobidb-lite",
                 "locations": [
                     {
-                        "start": 213,
-                        "end": 232,
+                        "start": 1,
+                        "end": 60,
                         "location-fragments": [
-                            {"start": 213, "end": 232, "dc-status": "CONTINUOUS"}
+                            {"start": 1, "end": 60, "dc-status": "CONTINUOUS"}
                         ],
                         "sequence-feature": None,
                     }
@@ -695,869 +1461,294 @@ matches = [
             },
             {
                 "signature": {
-                    "accession": "PTHR30555",
-                    "name": None,
-                    "description": "HYDROPEROXIDASE I, BIFUNCTIONAL CATALASE-PEROXIDASE",
-                    "type": "Family",
-                    "signatureLibraryRelease": {
-                        "library": "PANTHER",
-                        "version": "19.0",
-                    },
-                    "entry": {
-                        "accession": "IPR000763",
-                        "name": "Catalase_peroxidase",
-                        "description": "Catalase-peroxidase haem",
-                        "type": "Family",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PTHR30555:SF0",
-                "ancestralNode": "AN36",
-                "evalue": 0.0,
-                "score": 1236.8,
-                "locations": [
-                    {
-                        "start": 11,
-                        "end": 756,
-                        "hmmStart": 6,
-                        "hmmEnd": 730,
-                        "hmmLength": 0,
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 4,
-                        "envelopeEnd": 757,
-                        "location-fragments": [
-                            {"start": 11, "end": 756, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "PANTHER",
-            },
-            {
-                "signature": {
-                    "accession": "PIRSR600823-3",
-                    "name": "PIRSR600823-3",
-                    "description": None,
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "PIRSR",
-                        "version": "2025_01",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "PIRSR600823-3",
-                "score": 12.6,
-                "evalue": 0.01,
-                "locations": [
-                    {
-                        "start": 257,
-                        "end": 296,
-                        "hmmStart": 167,
-                        "hmmEnd": 205,
-                        "hmmLength": 331,
-                        "evalue": 0.01,
-                        "score": 12.6,
-                        "location-fragments": [
-                            {"start": 257, "end": 296, "dc-status": "CONTINUOUS"}
-                        ],
-                        "envelopeStart": 1,
-                        "envelopeEnd": 2,
-                        "sites": [
-                            {
-                                "description": "METAL: Calcium 2.",
-                                "numLocations": 1,
-                                "siteLocations": [
-                                    {"start": 290, "end": 290, "residue": "T"}
-                                ],
-                            },
-                            {
-                                "description": "METAL: Iron (heme axial ligand).",
-                                "numLocations": 1,
-                                "siteLocations": [
-                                    {"start": 289, "end": 289, "residue": "H"}
-                                ],
-                            },
-                        ],
-                    }
-                ],
-                "source": "PIRSR",
-            },
-            {
-                "signature": {
-                    "accession": "PIRSR601621-2",
-                    "name": "PIRSR601621-2",
-                    "description": None,
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "PIRSR",
-                        "version": "2025_01",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "PIRSR601621-2",
-                "score": 5.3,
-                "evalue": 1.7,
-                "locations": [
-                    {
-                        "start": 498,
-                        "end": 596,
-                        "hmmStart": 83,
-                        "hmmEnd": 169,
-                        "hmmLength": 370,
-                        "evalue": 1.7,
-                        "score": 5.3,
-                        "location-fragments": [
-                            {"start": 498, "end": 596, "dc-status": "CONTINUOUS"}
-                        ],
-                        "envelopeStart": 1,
-                        "envelopeEnd": 2,
-                        "sites": [
-                            {
-                                "description": "METAL: Calcium 1; via carbonyl oxygen.",
-                                "numLocations": 1,
-                                "siteLocations": [
-                                    {"start": 509, "end": 509, "residue": "G"}
-                                ],
-                            }
-                        ],
-                    }
-                ],
-                "source": "PIRSR",
-            },
-            {
-                "signature": {
-                    "accession": "PIRSR600823-2",
-                    "name": "PIRSR600823-2",
-                    "description": None,
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "PIRSR",
-                        "version": "2025_01",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "PIRSR600823-2",
-                "score": 12.6,
-                "evalue": 0.01,
-                "locations": [
-                    {
-                        "start": 257,
-                        "end": 296,
-                        "hmmStart": 167,
-                        "hmmEnd": 205,
-                        "hmmLength": 331,
-                        "evalue": 0.01,
-                        "score": 12.6,
-                        "location-fragments": [
-                            {"start": 257, "end": 296, "dc-status": "CONTINUOUS"}
-                        ],
-                        "envelopeStart": 1,
-                        "envelopeEnd": 2,
-                        "sites": [
-                            {
-                                "description": "BINDING: Substrate; via carbonyl oxygen.",
-                                "numLocations": 1,
-                                "siteLocations": [
-                                    {"start": 258, "end": 258, "residue": "P"}
-                                ],
-                            }
-                        ],
-                    }
-                ],
-                "source": "PIRSR",
-            },
-            {
-                "signature": {
-                    "accession": "PR00458",
-                    "name": "PEROXIDASE",
-                    "description": None,
-                    "type": "Family",
-                    "signatureLibraryRelease": {"library": "PRINTS", "version": "42.0"},
-                    "entry": {
-                        "accession": "IPR002016",
-                        "name": "Haem_peroxidase",
-                        "description": "Haem peroxidase",
-                        "type": "Domain",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PR00458",
-                "evalue": 1.2e-13,
-                "graphscan": "III.I",
-                "locations": [
-                    {
-                        "start": 93,
-                        "end": 107,
-                        "pvalue": 7.58e-05,
-                        "score": 36.08,
-                        "motifNumber": 1,
-                        "location-fragments": [
-                            {"start": 93, "end": 107, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 153,
-                        "end": 170,
-                        "pvalue": 1.77e-08,
-                        "score": 40.33,
-                        "motifNumber": 2,
-                        "location-fragments": [
-                            {"start": 153, "end": 170, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 171,
-                        "end": 183,
-                        "pvalue": 0.00231,
-                        "score": 40.69,
-                        "motifNumber": 3,
-                        "location-fragments": [
-                            {"start": 171, "end": 183, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 340,
-                        "end": 355,
-                        "pvalue": 2.79e-05,
-                        "score": 31.14,
-                        "motifNumber": 5,
-                        "location-fragments": [
-                            {"start": 340, "end": 355, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                ],
-                "source": "PRINTS",
-            },
-            {
-                "signature": {
-                    "accession": "PR00460",
-                    "name": "BPEROXIDASE",
-                    "description": "Bacterial haem catalase-peroxidase",
-                    "type": "Family",
-                    "signatureLibraryRelease": {"library": "PRINTS", "version": "42.0"},
-                    "entry": {
-                        "accession": "IPR000763",
-                        "name": "Catalase_peroxidase",
-                        "description": "Catalase-peroxidase haem",
-                        "type": "Family",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PR00460",
-                "evalue": 4.6e-56,
-                "graphscan": "IIIII",
-                "locations": [
-                    {
-                        "start": 29,
-                        "end": 51,
-                        "pvalue": 3.84e-12,
-                        "score": 61.34,
-                        "motifNumber": 1,
-                        "location-fragments": [
-                            {"start": 29, "end": 51, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 55,
-                        "end": 68,
-                        "pvalue": 1.59e-06,
-                        "score": 57.43,
-                        "motifNumber": 2,
-                        "location-fragments": [
-                            {"start": 55, "end": 68, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 70,
-                        "end": 95,
-                        "pvalue": 1.67e-15,
-                        "score": 76.25,
-                        "motifNumber": 3,
-                        "location-fragments": [
-                            {"start": 70, "end": 95, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 289,
-                        "end": 312,
-                        "pvalue": 4.55e-15,
-                        "score": 63.58,
-                        "motifNumber": 4,
-                        "location-fragments": [
-                            {"start": 289, "end": 312, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                    {
-                        "start": 502,
-                        "end": 528,
-                        "pvalue": 1.33e-15,
-                        "score": 72.14,
-                        "motifNumber": 5,
-                        "location-fragments": [
-                            {"start": 502, "end": 528, "dc-status": "CONTINUOUS"}
-                        ],
-                    },
-                ],
-                "source": "PRINTS",
-            },
-            {
-                "signature": {
-                    "accession": "PS00435",
-                    "name": "PEROXIDASE_1",
-                    "description": "Peroxidases proximal heme-ligand signature",
-                    "type": "Conserved_site",
-                    "signatureLibraryRelease": {
-                        "library": "PROSITE patterns",
-                        "version": "2025_01",
-                    },
-                    "entry": {
-                        "accession": "IPR019793",
-                        "name": "Peroxidases_heam-ligand_BS",
-                        "description": "Peroxidases heam-ligand binding site",
-                        "type": "Binding_site",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PS00435",
-                "locations": [
-                    {
-                        "start": 281,
-                        "end": 291,
-                        "cigarAlignment": "11M",
-                        "location-fragments": [
-                            {"start": 281, "end": 291, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "PROSITE patterns",
-            },
-            {
-                "signature": {
-                    "accession": "PS00436",
-                    "name": "PEROXIDASE_2",
-                    "description": "Peroxidases active site signature",
-                    "type": "Conserved_site",
-                    "signatureLibraryRelease": {
-                        "library": "PROSITE patterns",
-                        "version": "2025_01",
-                    },
-                    "entry": {
-                        "accession": "IPR019794",
-                        "name": "Peroxidases_AS",
-                        "description": "Peroxidase, active site",
-                        "type": "Active_site",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PS00436",
-                "locations": [
-                    {
-                        "start": 93,
-                        "end": 104,
-                        "cigarAlignment": "2M2I3M1I4M",
-                        "location-fragments": [
-                            {"start": 93, "end": 104, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "PROSITE patterns",
-            },
-            {
-                "signature": {
-                    "accession": "PS50873",
-                    "name": "PEROXIDASE_4",
-                    "description": "Plant heme peroxidase family profile",
+                    "accession": "PF13441",
+                    "name": "Gly-zipper_YMGG",
+                    "description": "YMGG-like Gly-zipper",
                     "type": "Domain",
-                    "signatureLibraryRelease": {
-                        "library": "PROSITE profiles",
-                        "version": "2025_01",
-                    },
+                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.2"},
                     "entry": {
-                        "accession": "IPR002016",
-                        "name": "Haem_peroxidase",
-                        "description": "Haem peroxidase",
+                        "accession": "IPR027367",
+                        "name": "Gly-zipper_YMGG",
+                        "description": "YMGG-like Gly-zipper",
                         "type": "Domain",
                         "parent": None,
                     },
                 },
-                "model-ac": "PS50873",
+                "model-ac": "PF13441",
+                "score": 29.6,
+                "evalue": 0.0018,
                 "locations": [
                     {
-                        "start": 135,
-                        "end": 446,
-                        "cigarAlignment": "78D10M3I48M61I29M1I17M7D6M19I9M1I4M16D34M34I28M2D3M4I1M10D",
+                        "start": 86,
+                        "end": 157,
+                        "hmmStart": 5,
+                        "hmmEnd": 71,
+                        "hmmLength": 73,
+                        "evalue": 0.003,
+                        "score": 28.9,
                         "location-fragments": [
-                            {"start": 135, "end": 446, "dc-status": "CONTINUOUS"}
-                        ],
-                        "score": 10.119789,
-                    }
-                ],
-                "source": "PROSITE profiles",
-            },
-            {
-                "signature": {
-                    "accession": "PF00141",
-                    "name": "peroxidase",
-                    "description": "Peroxidase",
-                    "type": "Domain",
-                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.0"},
-                    "entry": {
-                        "accession": "IPR002016",
-                        "name": "Haem_peroxidase",
-                        "description": "Haem peroxidase",
-                        "type": "Domain",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PF00141",
-                "score": 235.9,
-                "evalue": 1.7e-66,
-                "locations": [
-                    {
-                        "start": 89,
-                        "end": 416,
-                        "hmmStart": 12,
-                        "hmmEnd": 235,
-                        "hmmLength": 237,
-                        "evalue": 9.5e-38,
-                        "score": 141.9,
-                        "location-fragments": [
-                            {"start": 89, "end": 416, "dc-status": "CONTINUOUS"}
+                            {"start": 86, "end": 157, "dc-status": "CONTINUOUS"}
                         ],
                         "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 71,
-                        "envelopeEnd": 418,
-                    },
-                    {
-                        "start": 425,
-                        "end": 730,
-                        "hmmStart": 3,
-                        "hmmEnd": 236,
-                        "hmmLength": 237,
-                        "evalue": 6.9e-22,
-                        "score": 90.0,
-                        "location-fragments": [
-                            {"start": 425, "end": 730, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 423,
-                        "envelopeEnd": 731,
-                    },
-                ],
-                "source": "Pfam",
-            },
-            {
-                "signature": {
-                    "accession": "SSF48113",
-                    "name": None,
-                    "description": "Heme-dependent peroxidases",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "SUPERFAMILY",
-                        "version": "1.75",
-                    },
-                    "entry": {
-                        "accession": "IPR010255",
-                        "name": "Haem_peroxidase_sf",
-                        "description": "Haem peroxidase superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "0043632",
-                "locations": [
-                    {
-                        "start": 23,
-                        "end": 450,
-                        "evalue": 0.0,
-                        "hmmLength": 412,
-                        "location-fragments": [
-                            {"start": 23, "end": 450, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "SUPERFAMILY",
-            },
-            {
-                "signature": {
-                    "accession": "SSF48113",
-                    "name": None,
-                    "description": "Heme-dependent peroxidases",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "SUPERFAMILY",
-                        "version": "1.75",
-                    },
-                    "entry": {
-                        "accession": "IPR010255",
-                        "name": "Haem_peroxidase_sf",
-                        "description": "Haem peroxidase superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "0041122",
-                "locations": [
-                    {
-                        "start": 452,
-                        "end": 756,
-                        "evalue": 2.5e-108,
-                        "hmmLength": 308,
-                        "location-fragments": [
-                            {"start": 452, "end": 756, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "SUPERFAMILY",
-            },
-        ],
-    },
-    {
-        "md5": "01D33570F02BF5103D5C7D830B318AD5",
-        "matches": [
-            {
-                "signature": {
-                    "accession": "G3DSA:1.10.150.720",
-                    "name": None,
-                    "description": "Haloacid dehalogenase-like hydrolase",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
-                    },
-                    "entry": {
-                        "accession": "IPR044924",
-                        "name": "HAD-SF_hydro_IA_REG-2-like_cap",
-                        "description": "HAD-superfamily hydrolase, subfamily IA, REG-2-like, capping domain superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "3k1zA02",
-                "score": 109.6,
-                "evalue": 6.9e-31,
-                "locations": [
-                    {
-                        "start": 36,
-                        "end": 123,
-                        "hmmStart": 1,
-                        "hmmEnd": 143,
-                        "hmmLength": 84,
-                        "evalue": 1.5e-20,
-                        "score": 75.8,
-                        "location-fragments": [
-                            {"start": 36, "end": 123, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 22,
-                        "envelopeEnd": 190,
-                    }
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:3.40.50.1000",
-                    "name": None,
-                    "description": "HAD superfamily/HAD-like",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
-                    },
-                    "entry": {
-                        "accession": "IPR023214",
-                        "name": "HAD_sf",
-                        "description": "HAD superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "3k1zA01",
-                "score": 109.6,
-                "evalue": 6.9e-31,
-                "locations": [
-                    {
-                        "start": 22,
-                        "end": 180,
-                        "hmmStart": 1,
-                        "hmmEnd": 143,
-                        "hmmLength": 157,
-                        "evalue": 1.5e-20,
-                        "score": 75.8,
-                        "location-fragments": [
-                            {"start": 22, "end": 35, "dc-status": "C_TERMINAL_DISC"},
-                            {"start": 124, "end": 180, "dc-status": "N_TERMINAL_DISC"},
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 22,
-                        "envelopeEnd": 190,
-                    },
-                    {
-                        "start": 209,
-                        "end": 280,
-                        "hmmStart": 146,
-                        "hmmEnd": 204,
-                        "hmmLength": 157,
-                        "evalue": 4.8e-07,
-                        "score": 31.7,
-                        "location-fragments": [
-                            {"start": 209, "end": 280, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 205,
-                        "envelopeEnd": 287,
-                    },
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "PTHR46191",
-                    "name": None,
-                    "description": None,
-                    "type": "Family",
-                    "signatureLibraryRelease": {
-                        "library": "PANTHER",
-                        "version": "19.0",
-                    },
-                    "entry": {
-                        "accession": "IPR051828",
-                        "name": "HAD-like_hydrolase_domain",
-                        "description": "HAD-like hydrolase domain-containing protein",
-                        "type": "Family",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PTHR46191:SF2",
-                "ancestralNode": "AN91",
-                "evalue": 6.3e-57,
-                "score": 204.7,
-                "locations": [
-                    {
-                        "start": 14,
-                        "end": 328,
-                        "hmmStart": 3,
-                        "hmmEnd": 257,
-                        "hmmLength": 0,
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 1,
-                        "envelopeEnd": 331,
-                        "location-fragments": [
-                            {"start": 14, "end": 328, "dc-status": "CONTINUOUS"}
-                        ],
-                    }
-                ],
-                "source": "PANTHER",
-            },
-            {
-                "signature": {
-                    "accession": "SSF56784",
-                    "name": None,
-                    "description": "HAD-like",
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "SUPERFAMILY",
-                        "version": "1.75",
-                    },
-                    "entry": {
-                        "accession": "IPR036412",
-                        "name": "HAD-like_sf",
-                        "description": "HAD-like superfamily",
-                        "type": "Homologous_superfamily",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "0052884",
-                "locations": [
-                    {
-                        "start": 22,
-                        "end": 299,
-                        "evalue": 2.18e-09,
-                        "hmmLength": 247,
-                        "location-fragments": [
-                            {"start": 22, "end": 183, "dc-status": "C_TERMINAL_DISC"},
-                            {"start": 210, "end": 299, "dc-status": "N_TERMINAL_DISC"},
-                        ],
-                    }
-                ],
-                "source": "SUPERFAMILY",
-            },
-        ],
-    },
-    {
-        "md5": "00D333AE0DA214764A27985FD95C4F71",
-        "matches": [
-            {
-                "signature": {
-                    "accession": "G3DSA:2.60.120.1000",
-                    "name": None,
-                    "description": None,
-                    "type": "Homologous_superfamily",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-Gene3D",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "6fzvC00",
-                "score": 237.6,
-                "evalue": 4.2e-70,
-                "locations": [
-                    {
-                        "start": 1,
-                        "end": 212,
-                        "hmmStart": 15,
-                        "hmmEnd": 220,
-                        "hmmLength": 237,
-                        "evalue": 4.8e-70,
-                        "score": 237.5,
-                        "location-fragments": [
-                            {"start": 1, "end": 212, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "COMPLETE",
-                        "envelopeStart": 1,
-                        "envelopeEnd": 212,
-                    }
-                ],
-                "source": "CATH-Gene3D",
-            },
-            {
-                "signature": {
-                    "accession": "G3DSA:2.60.120.1000:FF:000022",
-                    "name": None,
-                    "description": "Col1a1 protein",
-                    "type": "Region",
-                    "signatureLibraryRelease": {
-                        "library": "CATH-FunFam",
-                        "version": "4.3.0",
-                    },
-                    "entry": None,
-                },
-                "model-ac": "2.60.120.1000-FF-000022",
-                "score": 194.1,
-                "evalue": 2.4e-57,
-                "locations": [
-                    {
-                        "start": 1,
-                        "end": 111,
-                        "hmmStart": 13,
-                        "hmmEnd": 122,
-                        "hmmLength": 123,
-                        "evalue": 4.1e-57,
-                        "score": 193.4,
-                        "location-fragments": [
-                            {"start": 1, "end": 111, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 1,
-                        "envelopeEnd": 111,
-                    }
-                ],
-                "source": "CATH-FunFam",
-            },
-            {
-                "signature": {
-                    "accession": "PS51461",
-                    "name": "NC1_FIB",
-                    "description": "Fibrillar collagen C-terminal non-collagenous (NC1) domain profile",
-                    "type": "Domain",
-                    "signatureLibraryRelease": {
-                        "library": "PROSITE profiles",
-                        "version": "2025_01",
-                    },
-                    "entry": {
-                        "accession": "IPR000885",
-                        "name": "Fib_collagen_C",
-                        "description": "Fibrillar collagen, C-terminal",
-                        "type": "Domain",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PS51461",
-                "locations": [
-                    {
-                        "start": 1,
-                        "end": 212,
-                        "cigarAlignment": "11D56M1D27M3I17M7I71M1D31M12D",
-                        "location-fragments": [
-                            {"start": 1, "end": 212, "dc-status": "CONTINUOUS"}
-                        ],
-                        "score": 59.908295,
-                    }
-                ],
-                "source": "PROSITE profiles",
-            },
-            {
-                "signature": {
-                    "accession": "PF01410",
-                    "name": "COLFI",
-                    "description": "Fibrillar collagen C-terminal domain",
-                    "type": "Family",
-                    "signatureLibraryRelease": {"library": "Pfam", "version": "38.0"},
-                    "entry": {
-                        "accession": "IPR000885",
-                        "name": "Fib_collagen_C",
-                        "description": "Fibrillar collagen, C-terminal",
-                        "type": "Domain",
-                        "parent": None,
-                    },
-                },
-                "model-ac": "PF01410",
-                "score": 240.3,
-                "evalue": 5.5e-68,
-                "locations": [
-                    {
-                        "start": 2,
-                        "end": 204,
-                        "hmmStart": 15,
-                        "hmmEnd": 214,
-                        "hmmLength": 233,
-                        "evalue": 1.7e-67,
-                        "score": 238.6,
-                        "location-fragments": [
-                            {"start": 2, "end": 204, "dc-status": "CONTINUOUS"}
-                        ],
-                        "hmmBounds": "INCOMPLETE",
-                        "envelopeStart": 1,
-                        "envelopeEnd": 211,
+                        "envelopeStart": 80,
+                        "envelopeEnd": 159,
                     }
                 ],
                 "source": "Pfam",
             },
             {
                 "signature": {
-                    "accession": "SM00038",
-                    "name": "COLFI",
-                    "description": "Fibrillar collagens C-terminal domain",
-                    "type": "Domain",
-                    "signatureLibraryRelease": {"library": "SMART", "version": "9.0"},
+                    "accession": "SSF103088",
+                    "name": None,
+                    "description": "OmpA-like",
+                    "type": "Homologous_superfamily",
+                    "signatureLibraryRelease": {
+                        "library": "SUPERFAMILY",
+                        "version": "1.75",
+                    },
                     "entry": {
-                        "accession": "IPR000885",
-                        "name": "Fib_collagen_C",
-                        "description": "Fibrillar collagen, C-terminal",
-                        "type": "Domain",
+                        "accession": "IPR036737",
+                        "name": "OmpA-like_sf",
+                        "description": "OmpA-like domain superfamily",
+                        "type": "Homologous_superfamily",
                         "parent": None,
                     },
                 },
-                "model-ac": "SM00038",
-                "score": 276.9,
-                "evalue": 1.6e-78,
+                "model-ac": "0051776",
+                "locations": [
+                    {
+                        "start": 189,
+                        "end": 309,
+                        "evalue": 4.58e-08,
+                        "hmmLength": 134,
+                        "location-fragments": [
+                            {"start": 189, "end": 309, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "SUPERFAMILY",
+            },
+            {
+                "signature": {
+                    "accession": "TMhelix_in-to-out",
+                    "name": None,
+                    "description": "Transmembrane alpha helix (in-to-out)",
+                    "type": "Region",
+                    "signatureLibraryRelease": {"library": "TMbed", "version": "1.0.2"},
+                    "entry": None,
+                },
+                "model-ac": "TMhelix_in-to-out",
+                "locations": [
+                    {
+                        "start": 110,
+                        "end": 128,
+                        "location-fragments": [
+                            {"start": 110, "end": 128, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                    {
+                        "start": 147,
+                        "end": 152,
+                        "location-fragments": [
+                            {"start": 147, "end": 152, "dc-status": "CONTINUOUS"}
+                        ],
+                    },
+                ],
+                "source": "TMbed",
+            },
+            {
+                "signature": {
+                    "accession": "TMhelix_out-to-in",
+                    "name": None,
+                    "description": "Transmembrane alpha helix (out-to-in)",
+                    "type": "Region",
+                    "signatureLibraryRelease": {"library": "TMbed", "version": "1.0.2"},
+                    "entry": None,
+                },
+                "model-ac": "TMhelix_out-to-in",
+                "locations": [
+                    {
+                        "start": 140,
+                        "end": 145,
+                        "location-fragments": [
+                            {"start": 140, "end": 145, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "TMbed",
+            },
+            {
+                "signature": {
+                    "accession": "PF00691",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "37.3",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 207,
+                        "end": 295,
+                        "location-fragments": [
+                            {"start": 207, "end": 295, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9973394,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "SSF103088",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "1.75",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 201,
+                        "end": 309,
+                        "location-fragments": [
+                            {"start": 201, "end": 309, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.99966717,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+            {
+                "signature": {
+                    "accession": "G3DSA:3.30.1330.60",
+                    "name": None,
+                    "description": None,
+                    "type": None,
+                    "signatureLibraryRelease": {
+                        "library": "InterPro-N",
+                        "version": "4.3.0",
+                    },
+                    "entry": None,
+                },
+                "model-ac": None,
+                "locations": [
+                    {
+                        "start": 164,
+                        "end": 311,
+                        "location-fragments": [
+                            {"start": 164, "end": 311, "dc-status": "CONTINUOUS"}
+                        ],
+                        "score": 0.9993629,
+                    }
+                ],
+                "source": "InterPro-N",
+            },
+        ],
+    },
+    {
+        "md5": "11831DB93C4E12AC6A98AD2DBFA4B64D",
+        "matches": [
+            {
+                "signature": {
+                    "accession": "NON_CYTOPLASMIC_DOMAIN",
+                    "name": None,
+                    "description": "Non cytoplasmic domain",
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "Phobius",
+                        "version": "1.01",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "NON_CYTOPLASMIC_DOMAIN",
                 "locations": [
                     {
                         "start": 1,
-                        "end": 212,
-                        "hmmStart": 1,
-                        "hmmEnd": 240,
-                        "hmmLength": 240,
-                        "evalue": 1.6e-78,
-                        "score": 276.9,
+                        "end": 5,
                         "location-fragments": [
-                            {"start": 1, "end": 212, "dc-status": "CONTINUOUS"}
+                            {"start": 1, "end": 5, "dc-status": "CONTINUOUS"}
                         ],
-                        "hmmBounds": "COMPLETE",
                     }
                 ],
-                "source": "SMART",
+                "source": "Phobius",
+            },
+            {
+                "signature": {
+                    "accession": "TRANSMEMBRANE",
+                    "name": None,
+                    "description": "Transmembrane region",
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "Phobius",
+                        "version": "1.01",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "TRANSMEMBRANE",
+                "locations": [
+                    {
+                        "start": 6,
+                        "end": 30,
+                        "location-fragments": [
+                            {"start": 6, "end": 30, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "Phobius",
+            },
+            {
+                "signature": {
+                    "accession": "CYTOPLASMIC_DOMAIN",
+                    "name": None,
+                    "description": "Cytoplasmic domain",
+                    "type": "Region",
+                    "signatureLibraryRelease": {
+                        "library": "Phobius",
+                        "version": "1.01",
+                    },
+                    "entry": None,
+                },
+                "model-ac": "CYTOPLASMIC_DOMAIN",
+                "locations": [
+                    {
+                        "start": 31,
+                        "end": 61,
+                        "location-fragments": [
+                            {"start": 31, "end": 61, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "Phobius",
+            },
+            {
+                "signature": {
+                    "accession": "TMhelix_out-to-in",
+                    "name": None,
+                    "description": "Transmembrane alpha helix (out-to-in)",
+                    "type": "Region",
+                    "signatureLibraryRelease": {"library": "TMbed", "version": "1.0.2"},
+                    "entry": None,
+                },
+                "model-ac": "TMhelix_out-to-in",
+                "locations": [
+                    {
+                        "start": 4,
+                        "end": 29,
+                        "location-fragments": [
+                            {"start": 4, "end": 29, "dc-status": "CONTINUOUS"}
+                        ],
+                    }
+                ],
+                "source": "TMbed",
             },
         ],
     },
