@@ -57,14 +57,14 @@ class Signature(BaseModel):
     accession: str
     name: str | None
     description: str | None
-    type: str
+    type: str | None
     signatureLibraryRelease: SignatureLibraryRelease
     entry: Entry | None
 
 
 class Match(BaseModel):
     signature: Signature
-    model_accession: str = Field(alias="model-ac")
+    model_accession: str | None = Field(alias="model-ac")
     source: str
     locations: list[Location]
     score: float | None = None
